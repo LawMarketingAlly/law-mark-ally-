@@ -198,6 +198,10 @@ button{cursor:pointer;border:none;background:none;font-family:inherit}
 .hw-list li{font-size:15px;line-height:1.65;color:var(--text-body)}
 .hw-list strong{display:block;color:var(--text-white);font-weight:700;font-size:15.5px;margin-bottom:2px}
 .hw-cta{position:relative;display:flex;justify-content:center;margin-top:44px}
+.switch-band{position:relative;margin-top:56px;display:flex;align-items:center;justify-content:space-between;gap:32px;padding:32px 36px;border-radius:18px;background:linear-gradient(135deg,rgba(232,139,31,.10),rgba(17,29,50,.9));border:1px solid rgba(232,139,31,.28)}
+.switch-band h3{font-size:24px;font-weight:800;letter-spacing:-.02em;color:#fff;margin-bottom:8px}
+.switch-band p{font-size:16px;line-height:1.65;color:var(--text-muted);max-width:720px}
+@media(max-width:799px){.switch-band{flex-direction:column;align-items:flex-start;padding:26px 22px;gap:20px}}
 @media(max-width:1000px){.hw-grid{grid-template-columns:1fr;max-width:640px;margin:0 auto}}
 @media(max-width:799px){.hw-head{margin-bottom:36px;text-align:left;align-items:flex-start}.hw-card{padding:24px 22px 26px}}
 @media(prefers-reduced-motion:reduce){.track-l,.track-r{animation:none}.pa-wrap{-webkit-mask-image:none;mask-image:none}.pa-track{width:auto}.pa-list{flex-wrap:wrap;justify-content:center;row-gap:12px;padding:0 20px}.pa-list[aria-hidden]{display:none}}
@@ -687,6 +691,13 @@ button{cursor:pointer;border:none;background:none;font-family:inherit}
     </div>
     <div class="hw-cta"><a href="#schedule" class="btn">Book an Independent Audit
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
+    <div class="switch-band reveal">
+      <div>
+        <h3>Changing <span class="green">agencies?</span></h3>
+        <p>Most firms pick their next agency from a sales pitch. We show you which agencies are actually winning in your market, how long their clients stay, and whether they already represent your competitors, before you sign anything.</p>
+      </div>
+      <a href="#schedule" class="btn btn-ghost">Talk Before You Sign</a>
+    </div>
   </div>
 </section>
 

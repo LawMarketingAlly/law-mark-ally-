@@ -402,57 +402,101 @@ button{cursor:pointer;border:none;background:none;font-family:inherit}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Law Marketing Ally",
-  "url": "https://www.lawmarketingally.com/",
-  "description": "Independent law firm marketing advisor providing strategy, vendor oversight, and performance tracking for law firms, plus SEO intelligence across organic search, the local map pack, and AI answers.",
-  "telephone": "+16026942905",
-  "priceRange": "$$",
-  "serviceType": "Law Firm Marketing Consulting",
-  "address": {
-    "@type": "PostalAddress",
-    "addressRegion": "AZ",
-    "addressCountry": "US"
-  },
-  "areaServed": {
-    "@type": "Country",
-    "name": "United States"
-  },
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Law Firm Marketing Services",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Market Snapshot"
-        }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.lawmarketingally.com/#organization",
+      "name": "Law Marketing Ally",
+      "url": "https://www.lawmarketingally.com/",
+      "email": "roger@lawmarketingally.com",
+      "telephone": "+16026942905",
+      "founder": {
+        "@id": "https://www.lawmarketingally.com/#roger-leathers"
       },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Strategy Blueprint"
-        }
+      "description": "Independent marketing advisor for law firms: strategy, agency oversight, and performance tracking across organic search, the local map pack, and AI answers."
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.lawmarketingally.com/#service",
+      "name": "Law Marketing Ally",
+      "url": "https://www.lawmarketingally.com/",
+      "description": "Independent law firm marketing advisor. Strategy built from what's actually winning, agency oversight, performance tracking, and agency selection, backed by 6Keywords market data.",
+      "telephone": "+16026942905",
+      "email": "roger@lawmarketingally.com",
+      "priceRange": "$$",
+      "serviceType": "Law Firm Marketing Consulting",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "AZ",
+        "addressCountry": "US"
       },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Ongoing Oversight"
-        }
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
       },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Agency Switch"
-        }
+      "founder": {
+        "@id": "https://www.lawmarketingally.com/#roger-leathers"
+      },
+      "parentOrganization": {
+        "@id": "https://www.lawmarketingally.com/#organization"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Law Firm Marketing Advisory Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Market Snapshot"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Strategy Blueprint"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ongoing Oversight"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Agency Switch"
+            }
+          }
+        ]
       }
-    ]
-  },
-  "sameAs": ["https://www.linkedin.com/in/roger-leathers-3b388929/"]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.lawmarketingally.com/#roger-leathers",
+      "name": "Roger Leathers",
+      "jobTitle": "Founder",
+      "worksFor": {
+        "@id": "https://www.lawmarketingally.com/#organization"
+      },
+      "url": "https://www.lawmarketingally.com/#meet-roger",
+      "image": "https://www.lawmarketingally.com/roger-leathers.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/roger-leathers-3b388929/"
+      ],
+      "knowsAbout": [
+        "Law firm marketing",
+        "SEO",
+        "Local search",
+        "AI search visibility",
+        "Marketing agency oversight"
+      ]
+    }
+  ]
 }
 </script>
 <script type="application/ld+json">
